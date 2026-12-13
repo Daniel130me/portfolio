@@ -45,6 +45,78 @@ const caseStudies = {
       'Worked on the interface for handling text, snippets, and file sharing.',
       'Developed the product using JavaScript and browser extension capabilities.'
     ], stack: ['JavaScript', 'Chrome extension APIs', 'Browser UI'], url: 'https://textclipper.vercel.app/'
+  },
+  xamverse: {
+    "title": "XamVerse",
+    "category": "EDTECH · OFFLINE-FIRST",
+    "intro": "An offline-first examination system designed for schools and exam centres where internet access may be unreliable.",
+    "contributions": [
+      "Designing examination workflows that can continue without a continuous internet connection.",
+      "Building local data persistence and synchronization between examination devices.",
+      "Developing exam delivery and administration interfaces."
+    ],
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Offline-first architecture"
+    ],
+    "url": "https://xamverse.com",
+    "image": "xamverse.svg"
+  },
+  novella: {
+    "title": "Novella",
+    "category": "BUSINESS SAAS · AI",
+    "intro": "A standalone business intelligence and management platform, formerly BizzGrowth, built to help business owners understand operations and make better decisions.",
+    "contributions": [
+      "Building a web-based business management and AI-assisted analysis experience.",
+      "Developing business data workflows and third-party integrations.",
+      "Working on database-backed application architecture and cloud deployment."
+    ],
+    "stack": [
+      "Next.js",
+      "PostgreSQL",
+      "AI integrations",
+      "Cloud deployment"
+    ],
+    "url": "https://novella.com",
+    "image": "novella.svg"
+  },
+  swiftermanager: {
+    "title": "SwifterManager",
+    "category": "PROJECT MANAGEMENT · SAAS",
+    "intro": "A project and task management platform, formerly FlowDeck, designed to help teams organize work and track progress.",
+    "contributions": [
+      "Building project, task, timeline and dashboard workflows.",
+      "Developing collaboration, attachment and integration features.",
+      "Maintaining application authentication, deployment and responsive interfaces."
+    ],
+    "stack": [
+      "Next.js",
+      "React",
+      "PostgreSQL",
+      "Cloud deployment"
+    ],
+    "url": "https://swiftermanager.com",
+    "image": "swiftermanager.svg"
+  },
+  chairmansoffice: {
+    "title": "Chairman's Office",
+    "category": "AI · BUSINESS SIMULATION",
+    "intro": "An immersive business simulation in which users manage a fictional enterprise through an executive phone interface and AI-driven characters.",
+    "contributions": [
+      "Developing a progressive web app with calls, messages, contacts and calendar workflows.",
+      "Building persistent conversations and character-driven business events.",
+      "Exploring voice integrations and autonomous character actions."
+    ],
+    "stack": [
+      "Next.js",
+      "PostgreSQL",
+      "PWA",
+      "AI voice integrations"
+    ],
+    "url": "https://chairmansoffice.com",
+    "image": "chairmansoffice.svg"
   }
 };
 
